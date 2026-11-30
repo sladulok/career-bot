@@ -1,0 +1,16 @@
+{
+  "name": "redstack",
+  "version": "0.1.1",
+  "description": "RedMod working mode plus red-judgment: predict the owner's answer before asking, act when the prediction is anchored and reversible, ask well when it is not.",
+  "author": {
+    "name": "redikultsev",
+    "url": "https://github.com/redikultsev"
+  },
+  "repository": "https://github.com/redikultsev/redstack",
+  "license": "MIT",
+  "keywords": ["autonomy", "questions", "judgment", "agents", "skills"],
+  "skills": [
+    "./skills/redmod",
+    "./skills/red-judgment"
+  ]
+}

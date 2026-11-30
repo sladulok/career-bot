@@ -1,0 +1,17 @@
+{
+  "name": "redstack",
+  "owner": {
+    "name": "redikultsev",
+    "url": "https://github.com/redikultsev"
+  },
+  "description": "Redstack: a working mode and a judgment layer for Claude Code agents that ask less and act on what they can anchor.",
+  "plugins": [
+    {
+      "name": "redstack",
+      "source": "./",
+      "description": "RedMod working mode plus red-judgment: predict the owner's answer before asking, act when the prediction is anchored and reversible, ask well when it is not.",
+      "category": "productivity",
+      "keywords": ["autonomy", "questions", "judgment", "agents", "skills"]
+    }
+  ]
+}
