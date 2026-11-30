@@ -1,0 +1,39 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file .env src/index.ts",
+    "start": "drizzle-kit migrate && NODE_ENV=production tsx src/index.ts",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "generate": "npx drizzle-kit generate",
+    "push": "npx drizzle-kit push",
+    "migrate": "npx drizzle-kit migrate",
+    "studio": "npx drizzle-kit studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@gramio/auto-retry": "^0.0.3",
+    "@gramio/split": "^0.0.1",
+    "@hono/node-server": "^1.19.14",
+    "drizzle-kit": "^0.31.10",
+    "drizzle-orm": "^0.45.2",
+    "env-var": "^7.5.0",
+    "gramio": "^0.14.0",
+    "hono": "^4.12.14",
+    "mammoth": "^1.13.0",
+    "postgres": "^3.4.9",
+    "tsx": "^4.21.0",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.12",
+    "@types/node": "^25.6.0",
+    "typescript": "^5.9.3"
+  },
+  "name": "career-bot",
+  "engines": {
+    "node": ">=22"
+  }
+}
